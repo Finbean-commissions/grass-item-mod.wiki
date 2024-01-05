@@ -1,6 +1,6 @@
 # Collectibles
 
-# Cards
-## Records
+# Records
+
 
 # Trinkets

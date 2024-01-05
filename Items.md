@@ -1,6 +1,6 @@
 # Collectibles
 
 # Records
-![recordDnB](https://github.com/Finbean-commissions/grass-item-mod/assets/128239913/4e5656d9-ca51-4728-9500-8a9f8a774fa9)
+![recordDnB](https://github.com/Finbean-commissions/grass-item-mod/assets/128239913/7750998b-36ea-4f29-ba5d-bf1cf5db84ff)
 
 # Trinkets
